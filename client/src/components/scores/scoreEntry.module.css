@@ -1,0 +1,119 @@
+@reference "../../index.css";
+
+.header {
+  @apply mb-8;
+}
+
+.title {
+  @apply text-2xl font-bold text-gray-900 mb-2;
+}
+
+.subtitle {
+  @apply text-gray-500 text-sm;
+}
+
+.form {
+  @apply mb-8;
+}
+
+.formGrid {
+  @apply grid grid-cols-1 gap-4;
+}
+
+@media (min-width: 768px) {
+  .formGrid {
+    @apply grid-cols-2;
+  }
+}
+
+.formGroup label {
+  @apply block text-sm font-semibold text-gray-700 mb-2;
+}
+
+.input {
+  @apply w-full px-4 py-3 border border-gray-300 rounded-lg text-base transition-all duration-200;
+}
+
+.input:focus {
+  @apply outline-none border-indigo-500 ring-2 ring-indigo-500/10;
+}
+
+.btnSubmit {
+  @apply bg-indigo-500 text-white px-8 py-3 rounded-lg font-semibold border-none cursor-pointer mt-4 transition-all duration-200;
+}
+
+.btnSubmit:hover {
+  @apply bg-indigo-700 -translate-y-0.5 shadow-md;
+}
+
+.btnSubmit:disabled {
+  @apply opacity-50 cursor-not-allowed;
+}
+
+.alert {
+  @apply p-4 rounded-lg mt-4 font-medium;
+}
+
+.alertSuccess {
+  @apply bg-green-100 text-green-800 border border-green-200;
+}
+
+.alertError {
+  @apply bg-red-100 text-red-800 border border-red-200;
+}
+
+.scoresHeader {
+  @apply flex justify-between items-center mb-4;
+}
+
+.scoresTitle {
+  @apply text-lg font-semibold text-gray-900;
+}
+
+.badge {
+  @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-green-100 text-green-800;
+}
+
+.scoresList {
+  @apply flex flex-col gap-3;
+}
+
+.scoreItem {
+  @apply flex items-center p-4 bg-gray-50 rounded-xl transition-all duration-200;
+}
+
+.scoreItem:hover {
+  @apply bg-gray-100 -translate-y-0.5 shadow-sm;
+}
+
+.scoreCircle {
+  @apply w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mr-4;
+}
+
+.scoreNumber {
+  @apply text-xl font-bold text-indigo-500;
+}
+
+.scoreDate {
+  @apply font-semibold text-gray-900 text-sm;
+}
+
+.scoreLabel {
+  @apply text-gray-500 text-xs mt-0.5;
+}
+
+.emptyState {
+  @apply text-center px-4 py-12 bg-gray-50 rounded-xl;
+}
+
+.emptyText {
+  @apply text-gray-500;
+}
+
+.infoBox {
+  @apply mt-6 p-4 bg-blue-50 border border-blue-100 rounded-lg;
+}
+
+.infoText {
+  @apply text-sm text-blue-800 leading-relaxed;
+}

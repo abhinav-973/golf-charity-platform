@@ -1,0 +1,166 @@
+@reference "../index.css";
+
+/* Container */
+.container {
+  @apply min-h-screen bg-gray-50;
+}
+
+/* Header */
+.header {
+  @apply bg-white border-b border-gray-200 py-6;
+}
+
+.headerContent {
+  @apply max-w-7xl mx-auto px-4 flex justify-between items-center;
+}
+
+.logo {
+  @apply text-2xl font-bold text-indigo-500;
+}
+
+.welcome {
+  @apply text-sm text-gray-500 mt-1;
+}
+
+.headerButtons {
+  @apply flex gap-3 items-center;
+}
+
+/* Warning Banner */
+.warningBanner {
+  @apply bg-yellow-100 border-b border-yellow-300 py-4;
+}
+
+.warningContent {
+  @apply max-w-7xl mx-auto px-4 flex justify-between items-center gap-4;
+}
+
+.warningText h3 {
+  @apply font-semibold text-yellow-800 text-base;
+}
+
+.warningText p {
+  @apply text-yellow-900 text-sm mt-1;
+}
+
+/* Main Content */
+.main {
+  @apply max-w-7xl mx-auto px-4 py-8;
+}
+
+.grid {
+  @apply grid grid-cols-1 gap-6;
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    @apply grid-cols-[320px_1fr];
+  }
+}
+
+/* Profile Card */
+.profileCard {
+  @apply bg-white rounded-2xl p-8 shadow-sm sticky top-8 h-fit;
+}
+
+.avatarSection {
+  @apply text-center mb-8;
+}
+
+.avatar {
+  @apply w-20 h-20 bg-gradient-to-br from-indigo-500 to-indigo-700 rounded-full mx-auto mb-4 flex items-center justify-center text-white text-2xl font-bold shadow-md;
+}
+
+.profileName {
+  @apply text-xl font-bold text-gray-900;
+}
+
+.profileEmail {
+  @apply text-sm text-gray-500 mt-1 break-all;
+}
+
+.profileStats {
+  @apply flex flex-col gap-6 border-t border-gray-200 pt-6;
+}
+
+.statItem label {
+  @apply text-sm text-gray-500 block mb-2 font-medium;
+}
+
+.badge {
+  @apply inline-flex items-center px-3 py-1.5 rounded-full text-sm font-semibold;
+}
+
+.badgeSuccess {
+  @apply bg-green-100 text-green-800;
+}
+
+.badgeWarning {
+  @apply bg-yellow-100 text-yellow-800;
+}
+
+.impactCard {
+  @apply bg-gradient-to-br from-orange-500 to-orange-600 p-4 rounded-xl;
+}
+
+.impactAmount {
+  @apply text-xl font-bold text-white;
+}
+
+.impactLabel {
+  @apply text-xs text-white/90 mt-1;
+}
+
+.memberSince {
+  @apply text-gray-900 font-medium;
+}
+
+/* Content Cards */
+.contentSection {
+  @apply flex flex-col gap-6;
+}
+
+.card {
+  @apply bg-white rounded-2xl p-8 shadow-sm transition-shadow duration-300;
+}
+
+.card:hover {
+  @apply shadow-xl;
+}
+
+/* Buttons */
+.btnPrimary {
+  @apply bg-indigo-500 text-white px-6 py-2.5 rounded-lg font-semibold text-sm border-none cursor-pointer transition-all duration-200;
+}
+
+.btnPrimary:hover {
+  @apply bg-indigo-700 -translate-y-0.5 shadow-md;
+}
+
+.btnPrimary:disabled {
+  @apply opacity-50 cursor-not-allowed;
+}
+
+.btnSecondary {
+  @apply bg-white text-gray-500 px-6 py-2.5 rounded-lg font-medium text-sm border border-gray-200 cursor-pointer transition-all duration-200;
+}
+
+.btnSecondary:hover {
+  @apply bg-gray-50 border-gray-300;
+}
+
+.btnDanger {
+  @apply bg-red-500 text-white px-6 py-2.5 rounded-lg font-semibold text-sm border-none cursor-pointer transition-all duration-200;
+}
+
+.btnDanger:hover {
+  @apply bg-red-600;
+}
+
+.btnCharity {
+  @apply bg-gradient-to-br from-orange-500 to-orange-600 text-white px-8 py-3 rounded-full font-bold border-none cursor-pointer transition-all duration-200 whitespace-nowrap;
+}
+
+.btnCharity:hover {
+  @apply -translate-y-1 shadow-lg;
+}
