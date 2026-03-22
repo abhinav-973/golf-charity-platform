@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { useAuth } from '../../context/AuthContext'
 import { scoreService } from '../../services/scoreService.js'
-import styles from './ScoreEntry.module.css'
+import styles from './scoreEntry.module.css'
 
 export default function ScoreEntry() {
   const { user } = useAuth()
